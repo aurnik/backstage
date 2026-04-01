@@ -172,7 +172,7 @@ backend:
   listen:
     port: 7007
   database:
-    client: better-sqlite3
+    client: embedded-postgres
     connection: ':memory:'
   cors:
     origin: http://localhost:3000
